@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-23 by U.S. Customs and Border Protection — 22 rates. Updated 2026-12-02.</summary>
+<summary>Table as text: published 2026-11-23 by U.S. Customs and Border Protection (the API currently flags this table as stale) — 22 rates. Updated 2026-12-06.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
