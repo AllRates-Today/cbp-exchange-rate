@@ -32,32 +32,13 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-04 by U.S. Customs and Border Protection — 22 rates. Updated 2026-12-08.</summary>
+<summary>Table as text: published 2026-12-11 by U.S. Customs and Border Protection — 3 rates. Updated 2026-12-15.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | USD | customs | 0.6911 |
-| EUR | USD | customs | 1.0841 |
-| GBP | USD | customs | 1.3196 |
-| NZD | USD | customs | 0.56 |
-| USD | BRL | customs | 5.6746 |
-| USD | CAD | customs | 1.4253 |
-| USD | CHF | customs | 0.8314 |
-| USD | CNY | customs | 6.7038 |
-| USD | DKK | customs | 6.6553 |
-| USD | HKD | customs | 7.8453 |
-| USD | INR | customs | 96.32 |
-| USD | JPY | customs | 157.63 |
-| USD | KRW | customs | 1317.46 |
-| USD | LKR | customs | 330.55 |
-| USD | MXN | customs | 19.744 |
-| USD | MYR | customs | 4.082 |
-| USD | NOK | customs | 9.6386 |
-| USD | SEK | customs | 10.0664 |
-| USD | SGD | customs | 1.2816 |
-| USD | THB | customs | 33.69 |
-| USD | TWD | customs | 33.02 |
-| USD | ZAR | customs | 16.7097 |
+| EUR | USD | customs | 1.079 |
+| USD | KRW | customs | 1325.28 |
+| USD | TWD | customs | 33.06 |
 
 </details>
 
